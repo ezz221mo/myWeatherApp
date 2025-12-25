@@ -1,0 +1,349 @@
+@import "tailwindcss";
+
+:root{
+    --color1 : hsl(243, 96%, 9%);
+    --color2 : hsl(243, 27%, 20%);
+    --color3 : hsl(243, 23%, 24%) ;
+    --color4 : hsl(243, 23%, 30%) ;
+    --color5 : hsl(240, 6%, 70%) ;
+    --color6 : hsl(250, 6%, 84%) ;
+    --color7 : hsl(0, 0%, 100%) ;
+    --OrangeColor : hsl(28, 100%, 52%) ; 
+    --BlueColor : hsl(233, 67%, 56%);
+    --BlueColor2 : hsl(248, 70%, 36%);
+    --FontBody : 18px;  
+}
+
+body {
+    background-color: var(--color1);
+    padding: 0;
+    margin: 0;
+    font-size: var(--FontBody);
+    font-family: serif ;
+    width: 100%;
+    height: 1000px;
+}
+.logo {
+   margin-left: 350px;
+   margin-top: 30px;
+   width: 270px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    background-color: transparent;
+}
+
+main {
+    color: var(--color7);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main .Search {
+    margin-top: 35px;
+}
+
+.Search h3{
+    font-weight: 700;
+    text-align: center;
+    font-size: calc(18px + var(--FontBody));
+}
+
+.Search .SearchInput {
+    display: flex;
+    gap: 15px;
+    margin-top: 19px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.SearchInput input {
+    width: 22rem;
+    background-color: var(--color3);
+    padding-left: 6px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: calc(3px + var(--FontBody));
+    transition: 0.4s ease;
+}
+
+.SearchInput button {
+    background-color: var(--BlueColor);
+    text-align: center;
+    width: 85px;
+    border: none;
+    border-radius: 5px;
+    font-weight: lighter;
+    font-size: 16px;
+    padding: 7px;
+    transition: .5s ease;
+}
+
+.SearchInput button:hover{
+    background-color: transparent;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.SearchInput input:focus {
+    letter-spacing: 5px;
+    outline: none;
+    width: 25rem;
+    border-radius: 50px;
+}
+
+main .WeatherInfo {
+    display: grid;
+    grid-template-columns: 50%;
+    position: relative;
+    right: 50px;
+}
+
+main section .Card {
+    position: relative;
+    width: 530px;
+}
+
+main section .CardInfo {
+    display: flex;
+    justify-content: space-between;
+    gap:40px;
+    text-align: center;
+    align-items: center;
+    position: relative;
+    top: 90px;
+    padding: 20px;
+    right: 130px;
+    z-index: 1;
+}
+
+main section .CardInfo .carde h5 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+main section .CardInfo .carde p {
+    font-weight: 400;
+    color: var(--color5);
+    padding-right: 10px;
+}
+
+main section .CardInfo h3 {
+    font-size: 80px;
+}
+
+main section .Card img{
+    position: absolute;
+    bottom: 40px;
+    right: 130px;
+    top: 80px;
+    width: 100%;
+}
+
+main section .DailyWeather {
+    position: relative;
+    top: 140px;
+    right: 118px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 530px ;
+}
+
+main section .DailyWeather div {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color3);
+    margin-right: 17px;
+    text-align: start;
+    padding: 10px;
+    width: 25%;
+    border-radius: 10px;
+    transition: all .4s ease;
+}
+
+main section .DailyWeather div p {
+    font-weight: 400;
+    color: var(--color5);
+    font-size: 15px;
+}
+
+main section .DailyWeather div h6{
+    font-size: calc(5px + var(--FontBody)); 
+}
+
+main section .DailyWeather div:hover {
+    scale: 1.2 ;
+    cursor: pointer;
+}
+
+.WeekWeather {
+  position: relative;
+  top: 220px;
+  right: 193px;
+  width: 500px;
+  color: var(--color7);
+}
+
+.week-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.WeekWeather .Week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+}
+
+.week-card {
+  background-color: var(--color3);
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: .3s ease;
+  width: 78px;
+}
+
+.week-card:hover {
+  scale: 1.08;
+  cursor: pointer;
+}
+
+.week-card > p {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.week-card img {
+  width: 60px;
+  margin: 0 auto 10px auto;
+}
+
+.week-temps {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.week-temps p:first-child {
+  font-weight: bold;
+}
+
+.week-temps p:last-child {
+  color: var(--color5);
+}
+
+/* ===========================
+   300px → 700px  (Mobile)
+   =========================== */
+@media (min-width:300px) and (max-width:700px){
+
+  body{
+    height: auto;
+  }
+
+  .logo{
+    margin: 20px auto;
+    width: 180px;
+  }
+
+  .Search h3{
+    font-size: 18px;
+  }
+
+  .SearchInput{
+    width: 100%;
+    justify-content: center;
+  }
+
+  .SearchInput input{
+    width: 14rem;
+  }
+
+  .SearchInput input:focus{
+    width: 15rem;
+  }
+
+  main .WeatherInfo{
+    position: static;
+    grid-template-columns: 1fr;
+  }
+
+  .Card{
+    width: 100%;
+  }
+
+  .CardInfo{
+    right: 0;
+    top: 40px;
+  }
+
+  .DailyWeather{
+    top: 60px;
+    right: 0;
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .DailyWeather div{
+    width: 45%;
+  }
+
+  .WeekWeather{
+    top: 120px;
+    right: 0;
+    width: 100%;
+  }
+
+  .WeekWeather .Week{
+    grid-template-columns: repeat(3,1fr);
+  }
+}
+
+
+
+
+
+/* ===========================
+   1121px → 1440px  (Desktop)
+   =========================== */
+@media (min-width:1121px) and (max-width:1440px){
+
+  .logo{
+    margin-left: 260px;
+    width: 250px;
+  }
+
+  main .WeatherInfo{
+    right: 40px;
+  }
+
+  .Card{
+    width: 520px;
+  }
+
+  .DailyWeather{
+    right: 80px;
+    width: 520px;
+  }
+
+  .WeekWeather{
+    right: 130px;
+    width: 520px;
+  }
+
+  .WeekWeather .Week{
+    grid-template-columns: repeat(7,1fr);
+  }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css"> 
+  <title>Frontend Mentor | Weather app</title>
+</head>
+<body>
+  <!--Main Project-->
+  
+    <div class="main"> 
+      <header>
+        <!--Nav Project-->
+        <nav>
+          <div class="Title">
+            <img class="logo" src="assets/images/logo.svg" alt="">
+          </div>
+        </nav>
+      </header>
+      <main>
+        <div class="Search">
+          <h3>How's The Sky Looking Today?</h3>
+          <div class="SearchInput">
+            <input  id="inpSearch" type="search"  placeholder="Search From Here">
+            <button id="buttonSearch" type="submit">Search</button>
+          </div>
+        </div>
+        <section class="WeatherInfo">
+          <div class="Card">
+            <div class="CardInfo">
+              <div class="carde">
+            <h5 id="infoTitle">Berlin, Germany</h5>
+              </div>
+            <h3 id="deg">20°</h3>
+            </div>
+            <img id="cardImg" src="assets/images/bg-today-large.svg">
+          </div>
+          <div class="DailyWeather">
+            <div >
+              <p>Feels Like</p>
+              <h6 id="Feels" >18°</h6>
+            </div>
+            <div>
+              <p>Humidity</p>
+              <h6 id="Humidity">46%</h6>
+            </div>
+            <div>
+              <p>Wind</p>
+              <h6 id="Wind">14 km/h</h6>
+            </div>
+            <div>
+              <p>Precipitation</p>
+              <h6 id="Precipitation">0mm</h6>
+            </div>
+          </div>
+        </section>
+        <section class="WeekWeather">
+  <div class="DailyForest">
+    <p class="week-title">Daily Forecast</p>
+
+    <div class="Week">
+
+      <!-- sunday -->
+      <div class="week-card">
+        <p>Sat</p>
+        <img src="assets/images/icon-snow.webp">
+        <div class="week-temps">
+          <p id="max">20</p>
+          <p id="min">14</p>
+        </div>
+      </div>
+
+      <!-- saturday -->
+      <div class="week-card">
+        <p>Sun</p>
+        <img src="assets/images/icon-storm.webp">
+        <div class="week-temps">
+          <p id="max1">21</p>
+          <p id="min1">15</p>
+        </div>
+      </div>
+
+      <!-- monday -->
+      <div class="week-card">
+        <p>Mon</p>
+        <img src="assets/images/icon-fog.webp">
+        <div class="week-temps">
+          <p id="max2">24</p>
+          <p id="min2">15</p>
+        </div>
+      </div>
+
+      <!-- thursday -->
+      <div class="week-card">
+        <p>Thu</p>
+        <img src="assets/images/icon-sunny.webp">
+        <div class="week-temps">
+          <p id="max3">24</p>
+          <p id="min3">14</p>
+        </div>
+      </div>
+
+      <!-- wednesday -->
+      <div class="week-card">
+        <p>Wed</p>
+        <img src="assets/images/icon-drizzle.webp">
+        <div class="week-temps">
+          <p id="max4">21</p>
+          <p id="min4">15</p>
+        </div>
+      </div>
+
+      <!-- tuesday -->
+      <div class="week-card">
+        <p>Tue</p>
+        <img src="assets/images/icon-rain.webp">
+        <div class="week-temps">
+          <p id="max5">20</p>
+          <p id="min5">14</p>
+        </div>
+      </div>
+
+      <!-- friday -->
+      <div class="week-card">
+        <p>Fri</p>
+        <img src="assets/images/icon-partly-cloudy.webp">
+        <div class="week-temps">
+          <p id="max6">25</p>
+          <p id="min6">13</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+        </section>
+      
+      </main>
+    </div>
+  <script src="main.js"></script>
+</body>
+</html>
